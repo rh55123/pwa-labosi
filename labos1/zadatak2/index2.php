@@ -1,0 +1,31 @@
+<?php 
+
+$ocjena_predmet1 = 1;
+$ocjena_predmet2 = 2;
+$ocjena_predmet3 = 3;
+$ocjena_predmet4 = 4;
+
+$prosjek = ($ocjena_predmet1 + $ocjena_predmet2 + $ocjena_predmet3 + $ocjena_predmet4)/4;
+
+//echo "<p>$prosjek</p>";
+
+if ($prosjek<1.5){
+    echo "Vaš prosjek je $prosjek (nedovoljan)"; 
+}else{
+    if ($prosjek<2.5 && $prosjek>=1.5){
+      echo "Vaš prosjek je $prosjek (dovoljan)"; 
+    }else{
+        if ($prosjek<3.5 && $prosjek>=2.5){
+            echo "Vaš prosjek je $prosjek (dobar)"; 
+        }else{
+            if ($prosjek<4.5 && $prosjek>=3.5){
+                echo "Vaš prosjek je $prosjek (vrlo dobar)"; 
+            }else{
+               if ($prosjek>=4.5){
+                    echo "Vaš prosjek je $prosjek (odličan)"; 
+                }
+            }
+        }
+    }
+}
+?>
